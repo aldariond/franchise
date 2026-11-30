@@ -1,5 +1,12 @@
-
 [build]
 command = "npm run build -- --target esnext"
 publish = "dist"
 
+[[headers]]
+for = "/*"
+[headers.values]
+X-Content-Type-Options = "nosniff"
+X-Frame-Options = "DENY"
+Referrer-Policy = "strict-origin-when-cross-origin"
+# Report-only until tested in production. Promote to Content-Security-Policy once clean.
+Content-Security-Policy-Report-Only = "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co; script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
