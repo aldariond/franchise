@@ -1,3 +1,5 @@
+Preview deployment test for Franchise HQ v2.2.
+
 # Franchise HQ 2.2 — existing database integration preview
 
 This source package preserves the v2.1 mobile football-themed interface and connects it to the Supabase table names and RPC argument names supplied during the existing TIDMO1K database upgrade. No database migration is included; do not rerun old v2.1 migrations. This is a preview, not a production-tested release.
